@@ -11,15 +11,35 @@ public class StackUse {
 
 //		stackUsingArray();
 //		stackUsingLL();
-//		System.out.println(balanceOutParenthesis("{()}"));
-//		reverseStackProblem();
+		System.out.println(balanceOutParenthesis("{()}"));
+		reverseStackProblem();
 		
 //		bracketRedundantProblem2();
-		boolean s = canBeValid(")(","00");
-		System.out.println(s);
+//		boolean s = canBeValid(")(","00");
+//		System.out.println(s);
+		
+//		stackusingQueue();
 		
 	}
 	
+	private static void stackusingQueue() throws StackEmptyException {
+		
+		StackUsingQueue stack = new StackUsingQueue();
+		stack.push(0);
+		stack.push(10);
+		stack.push(20);
+		stack.push(30);
+		
+		stack.print();
+		
+		System.out.println(stack.pop());
+		stack.print();
+		
+		System.out.println(stack.size());
+		System.out.println(stack.isEmpty());
+		
+	}
+
 	private static void reverseStackProblem() {
 
 		Stack<Integer> stack = new Stack<Integer>();
@@ -29,10 +49,12 @@ public class StackUse {
 		stack.add(4);
 		stack.add(5);
 		System.out.println(stack);
+		
 		Stack<Integer> helper = new Stack<Integer>();
 		Stack<Integer> result = reverseStackUsingHelperStack(stack, helper);
 		System.out.println(result);
 		System.out.println(result.pop());
+		System.out.println(result);
 		
 	}
 	

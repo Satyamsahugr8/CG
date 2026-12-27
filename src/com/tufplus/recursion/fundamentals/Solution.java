@@ -6,13 +6,16 @@ import java.util.Scanner;
 
 public class Solution {
 	public static void main(String[] args) {
+		
+		System.out.println(generateParenthesis(4));
+		
 		Scanner sc = new Scanner(System.in);
 		int n = sc.nextInt();
 		System.out.println(generateParenthesis(n));
 		sc.close();
 	}
 	
-    public static List<String> generateParenthesis(int n) {
+	public static List<String> generateParenthesis(int n) {
     	
     	List<String> listOfString = new ArrayList<String>();
     	return recursion(n , n, n, listOfString);
