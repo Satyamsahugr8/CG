@@ -48,98 +48,79 @@ public class Recursion3 {
 
 		// 1
 		// string subsequences
-		System.out.print("subsequences : ");
-		String[] answer = findSubSequences("xyz");
-		List<String> amss = findSubSequencesReturnList("abc");
-		amss.remove(0);
-		for (String string : amss) {
-			System.out.println(string);
-		}
+		// System.out.print("subsequences : ");
+		// String[] answer = findSubSequences("xyz");
+		// List<String> amss = findSubSequencesReturnList("abc");
+		// amss.remove(0);
+		// for (String string : amss) {
+		// 	System.out.println(string);
+		// }
 
 		// 2
 		// keyPad problem
-		System.out.print("keypad : ");
-		String[] str = findkeypadSubSequences(34, keypad);
-		List<String> stre = findkeypadSubSequencesReturnList("23", keypadChar);
-		String[] str2 = findkeypadSubSequences("23", keypadChar);
-//		List<String> stre = findkeypadSubSequencesReturnList("234", keypad);
-		for (String string : stre) {
-			System.out.println(string);
-		}
+// 		System.out.print("keypad : ");
+// 		String[] str = findkeypadSubSequences(34, keypad);
+// 		List<String> stre = findkeypadSubSequencesReturnList("23", keypadChar);
+// 		String[] str2 = findkeypadSubSequences("23", keypadChar);
+// //		List<String> stre = findkeypadSubSequencesReturnList("234", keypad);
+// 		for (String string : stre) {
+// 			System.out.println(string);
+// 		}
 
 		// 1.b
 		// print subsequences
 		// top down process
-		System.out.print("print subsequences : ");
-		printsubsequences("xyz", "");
+		// System.out.print("print subsequences : ");
+		// printsubsequences("xyz", "");
 
-		System.out.println();
+		// System.out.println();
 
-		// 2.b
-		// print keypad
-		System.out.print("print keypad : ");
-		printkeypadsubsequences(23, keypad, "");
+		// // 2.b
+		// // print keypad
+		// System.out.print("print keypad : ");
+		// printkeypadsubsequences(23, keypad, "");
 
-		System.out.println();
+		// System.out.println();
 
-		// 3
-		System.out.print("checkAB : ");
-		boolean aaa = checkAB("bb", true);
-		System.out.println(aaa);
+		// // 3
+		// System.out.print("checkAB : ");
+		// boolean aaa = checkAB("bb", true);
+		// System.out.println(aaa);
 
-		System.out.println();
+		// System.out.println();
 
-		System.out.println();
-		// 3.b
-		System.out.print("checkAbBest : " + checkABBest("abb"));
+		// System.out.println();
+		// // 3.b
+		// System.out.print("checkAbBest : " + checkABBest("abb"));
 
-		// 4
-		// staircase problem
-		System.out.println();
-		System.out.print("stairCase : ");
-		int b = stairCaseBest(3);
-		System.out.println(b);
+		// // 4
+		// // staircase problem
+		// System.out.println();
+		// System.out.print("stairCase : ");
+		// int b = stairCaseBest(3);
+		// System.out.println(b);
 
-		System.out.println();
-		System.out.println("return stair case : ");
-		ArrayList<String> staircaseWays = PepcodingRecursion.stairCaseBestReturn(3);
-		for (String string : staircaseWays) {
-			System.out.println(string);
-		}
+		// System.out.println();
+		// System.out.println("return stair case : ");
+		// ArrayList<String> staircaseWays = PepcodingRecursion.stairCaseBestReturn(3);
+		// for (String string : staircaseWays) {
+		// 	System.out.println(string);
+		// }
 
-		System.out.println();
-		System.out.print("stairCaseDP : ");
-		System.out.println(stairCaseBestDP(2));
+		// System.out.println();
+		// System.out.print("stairCaseDP : ");
+		// System.out.println(stairCaseBestDP(2));
 
-		System.out.println();
+		// System.out.println();
 
 		// 5
 		System.out.println("5:");
 		System.out.print("arraySubsequences : ");
-		int[] arr = { 1, 2, 3 };
+		int[] arr = {1, 2, 3};
 		int[] output = new int[0];
 		int[][] answeer = arraySubsequences(arr, 0);
-//		List<List<Integer>> lst = subsets(arr, 0);
-//		for (List<Integer> is : lst) {
-//			for (int is2 : is) {
-//				System.out.print(is2 + " ");
-//			}
-//			System.out.println();
-//		}
-
-		System.out.println();
-		// 5.b
-		System.out.print("print arraySubsequences : ");
-		printSubsetOfArray(arr, 0, output);
-
-		System.out.println();
-		// 6
-		// return sums to k
-		System.out.println("find sum to k : ");
-		int[] arrr = { 3, 2, 5, 1, 4, 6 };
-		int[][] annsss = sumsToK(arrr, 0, 8);
-
-		for (int[] is : annsss) {
+		List<List<Integer>> lst = subsets(arr, 0);
+		for (List<Integer> is : lst) {
 			for (int is2 : is) {
 				System.out.print(is2 + " ");
 			}
@@ -147,48 +128,67 @@ public class Recursion3 {
 		}
 
 		System.out.println();
-		System.out.println("print find sum to k : ");
-
-		int[] doutput = new int[0];
-		printSubsetSumToK(arrr, 0, 8, doutput);
-
-		// 7
-		// return all codes
-
-		Map<Integer, Character> map = new HashMap<>();
-
-		// Populate the map
-		for (int i = 1; i <= 26; i++) {
-			map.put(i, (char) ('a' + i - 1));
-		}
+		// 5.b
+		// System.out.print("print arraySubsequences : ");
+		// printSubsetOfArray(arr, 0, output);
 
 		System.out.println();
-		System.out.println("All codes : ");
-		String[] anssAtr = returnAllCodes("1123", map);
-		for (String is2 : anssAtr) {
-			System.out.println(is2);
-		}
+		// 6
+		// return sums to k
+// 		System.out.println("find sum to k : ");
+// 		int[] arrr = { 3, 2, 5, 1, 4, 6 };
+// 		int[][] annsss = sumsToK(arrr, 0, 8);
 
-		// print
-		System.out.println();
-		System.out.println("print allcode : ");
-		printAllCodes("1123", "");
+// 		for (int[] is : annsss) {
+// 			for (int is2 : is) {
+// 				System.out.print(is2 + " ");
+// 			}
+// 			System.out.println();
+// 		}
 
-		System.out.println();
-		// permutation
-		System.out.println("String permutation : ");
-		String st = "adg";
-//		String[] outtt = returnPermutation(st);
-		List<String> outtt = returnPermutationList("abc");
-		for (String is2 : outtt) {
-			System.out.println(is2 + " ");
-		}
+// 		System.out.println();
+// 		System.out.println("print find sum to k : ");
 
-		System.out.println();
-		// printpermutation
+// 		int[] doutput = new int[0];
+// 		printSubsetSumToK(arrr, 0, 8, doutput);
 
-		System.out.println("print String permutation : ");
-		printpermutation("abc", "");
+// 		// 7
+// 		// return all codes
+
+// 		Map<Integer, Character> map = new HashMap<>();
+
+// 		// Populate the map
+// 		for (int i = 1; i <= 26; i++) {
+// 			map.put(i, (char) ('a' + i - 1));
+// 		}
+
+// 		System.out.println();
+// 		System.out.println("All codes : ");
+// 		String[] anssAtr = returnAllCodes("1123", map);
+// 		for (String is2 : anssAtr) {
+// 			System.out.println(is2);
+// 		}
+
+// 		// print
+// 		System.out.println();
+// 		System.out.println("print allcode : ");
+// 		printAllCodes("1123", "");
+
+// 		System.out.println();
+// 		// permutation
+// 		System.out.println("String permutation : ");
+// 		String st = "adg";
+// //		String[] outtt = returnPermutation(st);
+// 		List<String> outtt = returnPermutationList("abc");
+// 		for (String is2 : outtt) {
+// 			System.out.println(is2 + " ");
+// 		}
+
+// 		System.out.println();
+// 		// printpermutation
+
+// 		System.out.println("print String permutation : ");
+// 		printpermutation("abc", "");
 
 	}
 

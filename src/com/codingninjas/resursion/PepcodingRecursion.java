@@ -165,6 +165,9 @@ public class PepcodingRecursion {
         return towerOfHanoi(n, 1, 2, 3);
     }
 	
+	// t1 source
+	// t2 target 
+	// t3 helper
     public static ArrayList<ArrayList<Integer>> towerOfHanoi(int n, int t1, int t3, int t2) {
         //    Write your code here.
 
@@ -184,7 +187,7 @@ public class PepcodingRecursion {
         
         answer.add(arr);
 
-        ArrayList<ArrayList<Integer>> right = towerOfHanoi( n - 1, t2, t3, t1 );
+        ArrayList<ArrayList<Integer>> right = towerOfHanoi( n - 1, t2, t3, t1);
         answer.addAll(right);
 
         return answer;
