@@ -8,8 +8,8 @@ public class CombinationSum {
 
 	public static void main(String[] args) {
 		
-//		combinationSum();
-		combinationSum2();
+		combinationSum();
+//		combinationSum2();
 //		combinationSum3();
 		
 	}

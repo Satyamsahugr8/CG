@@ -1,4 +1,4 @@
-package com.codingninjas.recursion;
+package com.codingninjas.recursion.fundamentals;
 
 public class LastIndexInArray {
     public static void main(String[] args) {

@@ -24,12 +24,12 @@ public class StringAndStringBufferUse {
 		System.out.println(str.concat("d")); // satyamd
 		System.out.println(str.startsWith("sat"));
 		System.out.println(str.endsWith("am"));
-		System.out.println(str.indent(1));
+//		System.out.println(str.indent(1));
 		System.out.println(str.indexOf('a'));
 		System.out.println(str.indexOf("s"));
 		System.out.println(str.replace('a', 't'));
 		System.out.println(str.replaceAll("s", "ss"));
-		System.out.println(str.strip());
+//		System.out.println(str.strip());
 		System.out.println(str.trim());
 		System.out.println(str.split(" "));
 		System.out.println(str.chars());

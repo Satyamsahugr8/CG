@@ -1,4 +1,4 @@
-package com.codingninjas.recursion;
+package com.codingninjas.recursion.fundamentals;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.adaptJavaQues.personalhealth.main;
+import com.codingninjas.recursion.PepcodingRecursion;
 @SuppressWarnings("unused")
 public class Recursion3 {
 
@@ -753,7 +754,7 @@ public class Recursion3 {
 		if ( arr.length == si ) {
 			List<List<Integer>> lstlst = new ArrayList<List<Integer>>();
 			List<Integer> temp = new ArrayList<>();
-			int[] nus = temp.stream().mapToInt(Integer::intValue).toArray();
+//			int[] nus = temp.stream().mapToInt(Integer::intValue).toArray();
 			lstlst.add(temp);
 			return lstlst;
 		}

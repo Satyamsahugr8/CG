@@ -1,4 +1,4 @@
-package com.aryan;
+package com.codewitharyan;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -93,12 +93,12 @@ public class DFSQuestions {
         // input for topological sort
         int V = 6;
         List<List<Integer>> adj = new ArrayList<>();
-        adj.add(List.of()); // Edges for vertex 0
-        adj.add(List.of()); // Edges for vertex 1
-        adj.add(List.of(3)); // Edges for vertex 2
-        adj.add(List.of(1)); // Edges for vertex 3
-        adj.add(List.of(0, 1)); // Edges for vertex 4
-        adj.add(List.of(0, 2)); // Edges for vertex 5
+//        adj.add(List.of()); // Edges for vertex 0
+//        adj.add(List.of()); // Edges for vertex 1
+//        adj.add(List.of(3)); // Edges for vertex 2
+//        adj.add(List.of(1)); // Edges for vertex 3
+//        adj.add(List.of(0, 1)); // Edges for vertex 4
+//        adj.add(List.of(0, 2)); // Edges for vertex 5
 
         int [] ans = dfsQuestions.topoSort(V, adj);
         System.out.println("Topological Sort: ");

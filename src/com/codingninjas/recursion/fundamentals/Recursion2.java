@@ -1,4 +1,4 @@
-package com.codingninjas.recursion;
+package com.codingninjas.recursion.fundamentals;
 
 public class Recursion2 {
 
@@ -76,8 +76,10 @@ public class Recursion2 {
 			return Integer.valueOf(str);
 		}
 		
-		//small
+		//small call
 		int small = stringToInt(str.substring(0, str.length()-1));
+		
+		// calculation
 		output = (small * 10) + Integer.valueOf(Character.toString(str.charAt(str.length()-1)));
 		return output;
 	}

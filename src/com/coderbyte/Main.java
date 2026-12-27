@@ -37,13 +37,13 @@ public class Main {
 	    
 	    while ( i < arr.length && j < brr.length ) {
 	    	
-	    	if ( Integer.parseInt(arr[i]) == Integer.parseInt(brr[j] ) ) {
+	    	if ( Integer.parseInt(arr[i]) == Integer.parseInt(brr[j]) ) {
 	    		al.add(arr[i]);
 	    		i++;
 	    		j++;
 	    	}
 	    	
-	    	else if ( Integer.parseInt(arr[i]) < Integer.parseInt(brr[j] ) ) {
+	    	else if ( Integer.parseInt(arr[i]) < Integer.parseInt(brr[j]) ) {
 	    		i++;
 	    	}
 	    	

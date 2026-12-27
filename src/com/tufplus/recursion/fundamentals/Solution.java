@@ -34,7 +34,7 @@ public class Solution {
 			if ( open >= 0 ) {
 				st.append('(');
 				open++;
-			} 
+			}
 			
 			if ( close >= 0 && open >= 1 ) {
 				st.append(')');
@@ -47,7 +47,7 @@ public class Solution {
 		}
 		
 		// recursion call
-		listOfString.addAll(recursion(n-1, open, close, listOfString));	
+		listOfString.addAll(recursion(n-1, open, close, listOfString));
 		
 		return listOfString;
 	}
